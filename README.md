@@ -39,7 +39,3 @@ New features, improvements, and refinements are still being worked on. Documenta
 
 - [Spotify Developer Platform](https://developer.spotify.com/) — Spotify integration.
 - [LRCLIB](https://lrclib.net/) — Synchronized lyrics.
-
-## License
-
-License information has not yet been specified.
