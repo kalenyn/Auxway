@@ -19,9 +19,17 @@ Built with a focus on performance, personalization, and functionality, Auxway br
 - **Playlist Sync** — Access and synchronize your saved Spotify playlists.
 - **Customization** — Personalize your listening experience with additional customization options.
 
+## Requirements
+
+- A Spotify Premium account.
+- An active internet connection.
+- A supported operating system.
+
 ## Spotify Integration
 
 Auxway connects to Spotify using the Spotify Developer Dashboard, allowing it to access your Spotify library and integrate with your existing music experience.
+
+A Spotify Premium subscription is required for music playback.
 
 Your liked songs and saved playlists can be synchronized with Auxway.
 
@@ -33,7 +41,7 @@ Download the ZIP file, extract it, and open Auxway.
 
 Auxway is currently under active development.
 
-New features, improvements, and refinements are still being worked on. Documentation, screenshots, and additional setup instructions will be added as the project develops.
+New features, improvements, and refinements are still being worked on.
 
 ## Credits & Services
 
